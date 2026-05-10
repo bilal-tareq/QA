@@ -1,0 +1,18 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "Task Manager System - نظام إدارة المهام",
+  "main": "Task_Manager_Project/app.js",
+  "scripts": {
+    "test": "npx tsc --skipLibCheck --target ES2020 --lib ES2020,DOM --module commonjs --outDir dist Testing_Documentation/4-Unit_Testing_Code/task_manager.test.ts --ignoreConfig && node dist/task_manager.test.js",
+    "test:full": "npx tsc --skipLibCheck --target ES2020 --lib ES2020,DOM --module commonjs --outDir dist Testing_Documentation/4-Unit_Testing_Code/complete_implementation.ts --ignoreConfig && node dist/complete_implementation.js",
+    "test:all": "npm run test && npm run test:full"
+  },
+  "keywords": ["task-manager", "unit-testing", "QA"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0"
+  }
+}
